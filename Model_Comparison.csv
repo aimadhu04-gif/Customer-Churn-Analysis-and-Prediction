@@ -1,0 +1,4 @@
+Model,Accuracy
+Logistic Regression,80.69552874378992
+Decision Tree,79.4180269694819
+Tuned Decision Tree,65.29453513129879
